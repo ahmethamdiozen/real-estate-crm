@@ -1,7 +1,14 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
 # dependencies
-node_modules/
-.pnp
-.pnp.js
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
 # testing
 /coverage
@@ -9,7 +16,6 @@ node_modules/
 # next.js
 /.next/
 /out/
-next-env.d.ts
 
 # production
 /build
@@ -24,19 +30,15 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files
-.env
-.env*.local
+# env files (can opt-in for committing if needed)
+.env*
 
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
-
-# prisma
-prisma/*.db
-prisma/*.db-journal
+next-env.d.ts
 
 # reference mockups (local only)
 emlak-crm.png

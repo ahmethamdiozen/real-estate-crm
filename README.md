@@ -16,3 +16,12 @@ A web-based customer relationship management application for real estate agents.
 - Tailwind CSS
 - PostgreSQL + Prisma ORM
 - Docker Compose (local Postgres)
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to see the app.
