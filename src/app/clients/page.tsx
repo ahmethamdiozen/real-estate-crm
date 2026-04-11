@@ -12,6 +12,25 @@ export default function ClientsPage() {
           New Client
         </button>
       </div>
+
+      {/* Search & Filter */}
+      <div className="mt-6 flex items-center gap-4">
+        <div className="relative flex-1">
+          <span className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">
+            🔍
+          </span>
+          <input
+            type="text"
+            placeholder="Search clients..."
+            className="w-full rounded-lg border border-slate-200 bg-white py-2.5 pl-10 pr-4 text-sm text-slate-700 placeholder-slate-400 outline-none focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]"
+          />
+        </div>
+        <select className="rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm text-slate-700 outline-none focus:border-[var(--primary)] focus:ring-1 focus:ring-[var(--primary)]">
+          <option value="">All Statuses</option>
+          <option value="active">Active</option>
+          <option value="potential">Potential</option>
+        </select>
+      </div>
     </div>
   );
 }
